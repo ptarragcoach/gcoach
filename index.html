@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Garmin AI Coach — Aplicación de Uso Personal</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #1d4ed8;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 2rem 1rem;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 2.25rem;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.06);
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 1.25rem;
+      margin-bottom: 1.5rem;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--accent);
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
+      border-radius: 999px;
+      padding: 0.2rem 0.7rem;
+      margin-bottom: 0.75rem;
+    }
+    h1 {
+      margin: 0 0 0.4rem 0;
+      font-size: 1.85rem;
+      line-height: 1.2;
+    }
+    h2 {
+      margin-top: 1.75rem;
+      margin-bottom: 0.5rem;
+      font-size: 1.15rem;
+    }
+    p, li { color: var(--muted); }
+    ul { padding-left: 1.25rem; }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    a:hover { text-decoration: underline; }
+    footer {
+      margin-top: 2rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.9rem;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <span class="badge">Herramienta privada de uso personal</span>
+      <h1>Garmin AI Coach</h1>
+      <p>Sincronización automatizada de telemetría deportiva y seguimiento de entrenamiento en Google Workspace.</p>
+    </header>
+
+    <section>
+      <h2>Descripción de la aplicación</h2>
+      <p>
+        <strong>Garmin AI Coach</strong> es una aplicación personal desarrollada y operada exclusivamente por su propietario,
+        <strong>Pedro Tarrafeta</strong>, para centralizar y analizar sus propios registros de entrenamiento de resistencia,
+        métricas de salud diaria y sesiones estructuradas en su cuenta personal de Google Drive y Google Sheets.
+      </p>
+    </section>
+
+    <section>
+      <h2>Funcionalidades principales</h2>
+      <ul>
+        <li>Exportación de archivos de telemetría de actividad (<code>.csv</code>) a carpetas autorizadas en Google Drive.</li>
+        <li>Lectura y actualización de hojas de seguimiento de entrenamiento y métricas en Google Sheets.</li>
+        <li>Sincronización de sesiones planificadas con el ecosistema Garmin Connect del propietario.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Acceso y disponibilidad</h2>
+      <p>
+        Esta aplicación no es un servicio comercial ni está abierta al registro de terceros. Su uso está restringido
+        únicamente a la cuenta del propietario.
+      </p>
+    </section>
+
+    <footer>
+      <span>Titular: Pedro Tarrafeta (<a href="mailto:ptarra@gmail.com">ptarra@gmail.com</a>)</span>
+      <a href="privacy.html">Política de Privacidad</a>
+    </footer>
+  </main>
+</body>
+</html>
